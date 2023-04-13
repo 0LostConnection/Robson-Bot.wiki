@@ -24,15 +24,13 @@ EmbedBuilder {
 interaction.reply({ embeds: [errorEmbed] })
 ```
 
-> *NOTE: you can also import the `Embeds` object from the client:*
+> *NOTEs: you can also import the `Embeds` object from the client:*
 > ```js
 > const { Embeds } = intearction.client.config
 > ```
 
-</br>
-
-> Available generators:
-> * `ERROR`
-> * `SUCCESS`
-> * `INFO`
+> *Available generators:*
+> * *`ERROR`*
+> * *`SUCCESS`*
+> * *`INFO`*
 
