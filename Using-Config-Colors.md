@@ -11,7 +11,12 @@ console.log(Colors.custom.Booster)
 // Return the discord booster pink decimal color number (16023551 -> #f47fff)
 ```
 
-> *NOTE: you can also import the `Colors` object from the client:*
+> *NOTES:* 
+>
+> *You can also import the `Colors` object from the client:*
 > ```js
 > const { Colors } = intearction.client.config
 > ```
+
+> When adding new colors, the key value must be the decimal color code. You can use a HEX to decimal converter website [like this one](https://www.rapidtables.com/convert/number/hex-to-decimal.html) for it.
+> 
